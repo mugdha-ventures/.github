@@ -13,8 +13,9 @@ At the exam centre, staff check candidates in using fingerprint or facial recogn
 | Product | What teams use it for |
 | --- | --- |
 | **[UniTree](https://unitree.mvpl.info/)** | HR teams onboard employees, manage shifts and review timesheets across companies. |
-| **EstateFlow** | Real estate teams follow a buyer’s enquiry through site visits, booking and payment collection. |
-| **Amplifyr** | Support teams manage WhatsApp conversations, follow up with customers and run campaigns. |
+| **[EstateFlow](https://estateflow.mvpl.info/)** | Real estate teams follow a buyer’s enquiry through site visits, booking and payment collection. |
+| **[Amplifyr](https://amplifyr.mvpl.info/)** | Support teams manage WhatsApp conversations, follow up with customers and run campaigns. |
+| **[Fashynation](https://fashynation.mvpl.info/)** | Garment factories track orders through cutting, stitching, buyer inspection and dispatch. |
 
 ### Who gets employee number `001`?
 
